@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PESA | Party of Social and Environmental Balance</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --verde-pesa: #1f7a4d;
+      --verde-claro: #e8f5ee;
+      --azul-pesa: #102a43;
+      --dorado-pesa: #d8a31a;
+      --gris-suave: #f6f8fa;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2933;
+      background-color: #ffffff;
+    }
+
+    .navbar {
+      background-color: var(--azul-pesa);
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color: #ffffff !important;
+    }
+
+    .nav-link:hover {
+      color: var(--dorado-pesa) !important;
+    }
+
+    .navbar-logo {
+      height: 40px;
+      width: auto;
+      margin-right: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .navbar-logo:hover {
+      transform: scale(1.05);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(16, 42, 67, 0.85), rgba(31, 122, 77, 0.85)),
+                  url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 120px 0;
+    }
+
+    .hero-logo {
+      height: 95px;
+      width: auto;
+      margin-bottom: 20px;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 10px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+    }
+
+    .hero .lead {
+      font-size: 1.3rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      color: var(--azul-pesa);
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .section-subtitle {
+      color: var(--verde-pesa);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.9rem;
+    }
+
+    .card-custom {
+      border: none;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(16, 42, 67, 0.08);
+      height: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-custom:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 35px rgba(16, 42, 67, 0.15);
+    }
+
+    .icon-box {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--verde-claro);
+      color: var(--verde-pesa);
+      font-size: 1.8rem;
+      margin-bottom: 18px;
+    }
+
+    .bg-soft {
+      background-color: var(--gris-suave);
+    }
+
+    .badge-pesa {
+      background-color: var(--verde-claro);
+      color: var(--verde-pesa);
+      border: 1px solid rgba(31, 122, 77, 0.2);
+      font-weight: 600;
+    }
+
+    .legal-box {
+      background-color: #ffffff;
+      border-left: 5px solid var(--dorado-pesa);
+      padding: 22px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(16, 42, 67, 0.08);
+    }
+
+    .emblema {
+      width: 210px;
+      height: auto;
+      margin: 0 auto 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      padding: 0;
+      box-shadow: none;
+      border: none;
+      border-radius: 0;
+    }
+
+    .emblema img {
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .timeline-item {
+      border-left: 4px solid var(--verde-pesa);
+      padding-left: 20px;
+      margin-bottom: 22px;
+    }
+
+    footer {
+      background-color: var(--azul-pesa);
+      color: white;
+      padding: 35px 0;
+    }
+
+    .btn-pesa {
+      background-color: var(--dorado-pesa);
+      border: none;
+      color: var(--azul-pesa);
+      font-weight: 700;
+    }
+
+    .btn-pesa:hover {
+      background-color: #c39213;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#inicio">
+        <img src="logo.png" alt="Logo PESA" class="navbar-logo">
+        <span class="fw-bold">PESA</span>
+      </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+          <li class="nav-item"><a class="nav-link" href="#principios">Principles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#plan">Action Plan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#estatutos">Statutes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#emblema">Emblem</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="hero text-center">
+    <div class="container">
+      <span class="badge rounded-pill text-bg-light mb-3 px-4 py-2">Party of Social and Environmental Balance</span>
+      <br>
+      <img src="logo.png" alt="Logo PESA" class="hero-logo">
+      <h1>PESA</h1>
+      <p class="lead mt-3">
+        Growth with justice, future with balance.
+      </p>
+      <p class="mt-4 mx-auto" style="max-width: 850px;">
+        PESA is a political proposal that seeks to connect economic development,
+        social justice, and environmental protection in order to build a fairer,
+        more sustainable, and more democratic Mexico.
+      </p>
+      <a href="#plan" class="btn btn-pesa btn-lg mt-3">Explore the plan</a>
+    </div>
+  </header>
+
+  <!-- VISIÓN -->
+  <section id="vision" class="py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="section-subtitle">Our vision</p>
+          <h2 class="section-title">A Mexico with development, well-being, and sustainability</h2>
+          <p>
+            Mexico faces social inequality, limited economic growth, and environmental deterioration.
+            PESA emerges as a responsible response to this reality by proposing a model of
+            sustainable development with a social focus.
+          </p>
+          <p>
+            The proposal recognizes the value of the market as a driver of growth, but argues that
+            it must operate under principles of social responsibility, equity, and respect for the environment.
+          </p>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="card card-custom p-4">
+                <div class="icon-box"><i class="bi bi-people"></i></div>
+                <h5>Social justice</h5>
+                <p>Reducing inequalities and guaranteeing fundamental rights.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card card-custom p-4">
+                <div class="icon-box"><i class="bi bi-graph-up-arrow"></i></div>
+                <h5>Inclusive economy</h5>
+                <p>Promoting decent work, productivity, and real opportunities.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card card-custom p-4">
+                <div class="icon-box"><i class="bi bi-tree"></i></div>
+                <h5>Sustainability</h5>
+                <p>Protecting the natural resources of present and future generations.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card card-custom p-4">
+                <div class="icon-box"><i class="bi bi-bank"></i></div>
+                <h5>Democracy</h5>
+                <p>Strengthening citizen participation, transparency, and legality.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNDAMENTO LEGAL -->
+  <section class="py-5 bg-soft">
+    <div class="container py-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5">
+          <p class="section-subtitle">Legal foundation</p>
+          <h2 class="section-title">Constitutional and legal basis</h2>
+          <p>
+            PESA’s proposal is based on Article 41 of the Political Constitution of the United Mexican States
+            and on the General Law of Political Parties.
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="legal-box">
+            <h5><i class="bi bi-file-earmark-text me-2"></i>Constitutional Article 41</h5>
+            <p>
+              It regulates the participation of political parties in the democratic life of the country,
+              promoting citizen participation, transparency, legality, and democratic processes.
+            </p>
+            <h5><i class="bi bi-journal-check me-2"></i>General Law of Political Parties, Article 37</h5>
+            <p class="mb-0">
+              It establishes that the declaration of principles must include respect for the Constitution,
+              ideological principles, peaceful means, democratic procedures, and equal opportunities between women and men.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPIOS -->
+  <section id="principios" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <p class="section-subtitle">Declaration of principles</p>
+        <h2 class="section-title">The values that guide PESA</h2>
+        <p class="mx-auto" style="max-width: 850px;">
+          PESA is guided by a realistic and human vision: to grow economically without excluding the population
+          and without destroying the natural environment.
+        </p>
+        <a href="https://drive.google.com/file/d/1vkrcX7d8tiayTN5SZcA499LAU3xSC6dD/view?usp=sharing" target="_blank" class="btn btn-pesa mt-3">
+            View the declaration of principles document.
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom p-4 text-center">
+            <div class="icon-box mx-auto"><i class="bi bi-shield-check"></i></div>
+            <h5>Legality</h5>
+            <p>Respect for the Constitution, the laws, and Mexican institutions.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom p-4 text-center">
+            <div class="icon-box mx-auto"><i class="bi bi-heart"></i></div>
+            <h5>Responsibility</h5>
+            <p>Public decisions designed for both the present and the future.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom p-4 text-center">
+            <div class="icon-box mx-auto"><i class="bi bi-person-check"></i></div>
+            <h5>Inclusion</h5>
+            <p>Political participation with equal opportunities for all people.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom p-4 text-center">
+            <div class="icon-box mx-auto"><i class="bi bi-recycle"></i></div>
+            <h5>Sustainability</h5>
+            <p>Environmental protection and responsible use of natural resources.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN DE ACCIÓN -->
+  <section id="plan" class="py-5 bg-soft">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <p class="section-subtitle">Action Plan</p>
+        <h2 class="section-title">Three actions to transform Mexico</h2>
+        <p class="mx-auto" style="max-width: 850px;">
+          PESA’s plan is organized into three general actions: clean energy, decent work, and water management.
+        </p>
+        <a href="https://drive.google.com/file/d/1OxdcTPKYyr7sGPaWkfXW6ylmOosgwjsO/view?usp=sharing" target="_blank" class="btn btn-pesa mt-3">
+            View the action plan document.
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="card card-custom p-4">
+            <div class="icon-box"><i class="bi bi-sun"></i></div>
+            <h4>1. Sustainable energy transition</h4>
+            <span class="badge badge-pesa mb-3">Clean energy</span>
+            <p><strong>Problem:</strong> Mexico maintains a strong dependence on fossil fuels.</p>
+            <p><strong>Proposal:</strong> Promote solar and wind energy, tax incentives for green companies, and the gradual reduction of fossil fuel use.</p>
+            <p><strong>Expected result:</strong> Less pollution, green jobs, and sustainable economic growth.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card card-custom p-4">
+            <div class="icon-box"><i class="bi bi-briefcase"></i></div>
+            <h4>2. Formalization and dignification of work</h4>
+            <span class="badge badge-pesa mb-3">Decent work</span>
+            <p><strong>Problem:</strong> A large share of workers are employed in the informal economy.</p>
+            <p><strong>Proposal:</strong> Tax simplification for small businesses, universal social security, and technical training.</p>
+            <p><strong>Expected result:</strong> Better income, higher productivity, and a stronger national economy.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card card-custom p-4">
+            <div class="icon-box"><i class="bi bi-droplet"></i></div>
+            <h4>3. National water management system</h4>
+            <span class="badge badge-pesa mb-3">Water and sustainability</span>
+            <p><strong>Problem:</strong> Mexico faces water stress and inequality in access to water.</p>
+            <p><strong>Proposal:</strong> Modernize infrastructure, create community-based systems, and regulate industrial use.</p>
+            <p><strong>Expected result:</strong> Equitable access to water and sustainable management of the resource.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTATUTOS -->
+  <section id="estatutos" class="py-5">
+    <div class="container py-4">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <p class="section-subtitle">Party statutes</p>
+          <h2 class="section-title">Democratic internal organization</h2>
+          <p>
+            The statutes define how the party is internally organized, operated, and regulated.
+            Their purpose is to guarantee democratic participation, transparency, legality, and internal discipline.
+          </p>
+          <p>
+            PESA is structured through national bodies, state committees, and citizen participation mechanisms.
+          </p>
+          <a href="https://drive.google.com/file/d/17pw4S5p-GxWhgdq1RhI7UJx6-Pw52qdC/view" target="_blank" class="btn btn-pesa mt-3">
+            View the complete statutes document
+          </a>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="timeline-item">
+            <h5>Organization</h5>
+            <p>National assembly, state committees, and national executive committee.</p>
+          </div>
+          <div class="timeline-item">
+            <h5>Operation</h5>
+            <p>Strategic decisions are approved through periodic sessions and internal voting.</p>
+          </div>
+          <div class="timeline-item">
+            <h5>Membership</h5>
+            <p>Membership is individual, voluntary, free, and peaceful.</p>
+          </div>
+          <div class="timeline-item">
+            <h5>Candidacies</h5>
+            <p>Candidates are elected democratically, considering professional merit, political training, and gender parity.</p>
+          </div>
+          <div class="timeline-item">
+            <h5>Discipline and sanctions</h5>
+            <p>Acts of corruption or noncompliance may be sanctioned with a warning, suspension, or expulsion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMBLEMA -->
+  <section id="emblema" class="py-5 bg-soft">
+    <div class="container py-4 text-center">
+      <p class="section-subtitle">Visual identity</p>
+      <h2 class="section-title">Proposed emblem</h2>
+
+      <div class="emblema">
+        <img src="logo.png" alt="Emblema oficial de PESA">
+      </div>
+
+      <p class="mx-auto" style="max-width: 850px;">
+        PESA’s official emblem represents the identity of the Party of Social and Environmental Balance.
+        Its design communicates the relationship between social justice, responsible development, and environmental care,
+        visually integrating the party’s central idea: building a future with balance for Mexico.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-5">
+    <div class="container py-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <p class="section-subtitle">Contact</p>
+          <h2 class="section-title">Take part in building a balanced Mexico</h2>
+          <p>
+            PESA invites citizens to learn, participate, and propose solutions to strengthen
+            democracy, social justice, and environmental care.
+          </p>
+          <form class="row g-3 mt-4">
+            <div class="col-md-6">
+              <input type="text" class="form-control form-control-lg" placeholder="Name">
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control form-control-lg" placeholder="Email address">
+            </div>
+            <div class="col-12">
+              <textarea class="form-control form-control-lg" rows="4" placeholder="Message"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="button" class="btn btn-pesa btn-lg">Send message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center">
+    <div class="container">
+      <h5 class="fw-bold">PESA</h5>
+      <p class="mb-1">Party of Social and Environmental Balance</p>
+      <p class="mb-0">Growth with justice, future with balance.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
